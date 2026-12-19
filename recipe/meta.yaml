@@ -3,7 +3,7 @@
 
 package:
   name: r-tractor.base
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 805ccbd6161e5ecc4d7e294c6ca440c25776c9608275689ccafd7b78d9fdb820
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
